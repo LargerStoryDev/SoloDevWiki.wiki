@@ -27,7 +27,7 @@ This will create a **drop zone** which is were your modular content cane be plac
  	 2. Click Add+>File 
  	 	
         ![alt text](https://solodev.zendesk.com/hc/en-us/article_attachments/115003466047/Screen_Shot_2017-01-24_at_9.54.01_AM.png "Upload File")
-        image here
+        ![upload](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/upload.PNG)
         image here
  3. **Once uploaded, navigate to your `www` folder**
  4. **Click Add+>Page**
