@@ -28,19 +28,19 @@ This will create a **drop zone** which is were your modular content cane be plac
  	 	
         ![alt text](https://solodev.zendesk.com/hc/en-us/article_attachments/115003466047/Screen_Shot_2017-01-24_at_9.54.01_AM.png "Upload File")
         ![upload](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/upload.PNG)
-        image here
+        ![uploaded](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/uploaded.PNG)
  3. **Once uploaded, navigate to your `www` folder**
  4. **Click Add+>Page**
  5. **Create your `Page` and with file type .stml (Do not choose a template for the template drop down menu.)**
  6. **Save your new `Page` you just created.**
      	
-      image here
+      ![page](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/stmlBefore.PNG)
  7. **Now click the Drop Zone. It should turn blue, then click your `.tpl` template file under you `templates` folder.**
       
-      image here
+      ![blue box page](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/blueBox.PNG)
  8. **It should now Look like this:**
       		
-       image here
+       ![Finish Product](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/Templates/finishedProduct.PNG)
  9. **Hit `Publish` and your're done!**
         
      	 
