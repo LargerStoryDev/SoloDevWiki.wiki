@@ -1,5 +1,10 @@
 # SoloDev's API
 
+### SoloDev Docs
+
+* [API](https://solodev.zendesk.com/hc/en-us/articles/115007389447-API)
+* [API Info](https://solodev.zendesk.com/hc/en-us/articles/221384527-API-Info)
+
 ## API Basics
 
 SoloDev provides and API Url that you can call to receive Your data in and datatable that you have created. To obtain your API Url:
