@@ -7,7 +7,7 @@ SoloDev provides and API Url that you can call to receive Your data in and datat
 1. Go to your datatble you want to process
 2. Click `modify`
 
-	image here
+	![API Info](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/API/APIData.PNG)
 	
     A screen like above should show up.
 3. Click `API INFO`
@@ -26,6 +26,6 @@ SoloDev provides and API Url that you can call to receive Your data in and datat
 
 6. When you navigate to your new API Url, you'll see something like this:
 	
-    image here
+    ![API Data](https://github.com/LargerStoryDev/SoloDevWiki/blob/master/Images/API/getAPI.PNG)
     
  	You will recieve data in the form of JSON and you can now process this data however you want!
